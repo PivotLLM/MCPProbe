@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository has moved to [github.com/BisonNine/mcpprobe](https://github.com/BisonNine/mcpprobe).**
+> The Go module is now `go.bison9.com/mcpprobe`. This repository is no longer maintained and will be archived.
+
 # MCPProbe
 
 This utility is for testing MCP (Model Context Protocol) servers. MCPProbe enumerates server capabilities and provides full tool calling functionality, allowing you to execute MCP tools directly from the command line and see their responses.
